@@ -1,0 +1,4 @@
+usd = 100
+rate = 0.92
+eur = usd * rate
+print(f"{usd} USD = {eur} EUR")
